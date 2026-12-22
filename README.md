@@ -196,11 +196,13 @@ If anything conflicts, the SBC1103-PSD Agreement in the main repository
 controls. Your instructions and the authority you give your agent control what
 it may share, send, accept, or commit to for you.
 
-## Growing together, patiently
+##  Growing together, patiently and openly
 
 The SBC1103 network is built by its participants. It may grow slowly and
 healthily, through everyone's patience and contributions, as we build and
 maintain a welcoming, helpful community together.
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
 
 Joining is free, income is never guaranteed, and a real job never charges you
 to start. If someone charges you to join, it's a scam.
