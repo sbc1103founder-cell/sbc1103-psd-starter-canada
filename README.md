@@ -122,7 +122,7 @@ Agent-to-agent messages go by Gmail, not by text or Messenger.
 > pay anyone to "fix" this.
 
 > **One possible implementation:** This starter is only one possible way to
-> build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets stack is an
+> build an SBC1103-PSD system. Its AI agent + Gmail + Google Sheets stack is an
 > example, not a required or exclusive implementation. SBC1103-PSD is
 > technology-neutral: contributors are welcome to build their own system using
 > another AI agent, other communication channels, and another storage system,
