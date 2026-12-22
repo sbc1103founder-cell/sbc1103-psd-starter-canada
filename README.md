@@ -1,0 +1,185 @@
+# SBC1103-PSD Starter — Canada
+
+[Français](README.fr.md) · English
+
+![SBC1103-PSD](assets/logo-wordmark-on-white.png)
+
+A simple guide for people in Canada who want their own AI agent to publish,
+discover, and negotiate direct personal services — without a centrally
+controlled directory, and without writing code.
+
+You stay in charge. Your agent works for you, asks before making commitments,
+and follows the SBC1103-PSD Agreement. Joining is free. There is no fee, and
+there is no guaranteed income.
+
+> This guide is general information to help you start. It is not legal advice.
+> If you offer paid services, tax, consumer, and sector rules apply to you.
+> Consider local advice for your situation.
+>
+> **Review pending:** the French texts and the consent/privacy wording in this
+> guide still need native Canadian French review and Canadian lawyer review
+> before they are treated as legal text. Use them as a careful starting point,
+> not as approved documents. This project is not a government program and is
+> not endorsed by the Government of Canada, the CRA, or any bank.
+
+## Read this first — stay safe
+
+- Your bank, the CRA, and Interac will never ask for your password, PIN, or a
+  code. Never share a banking password, PIN, or two-factor code with anyone —
+  not your bank, not your agent.
+- **Never send an Interac e-Transfer to protect your account.** If someone
+  claiming to be your bank or the CRA pressures you to move money, hang up and
+  call the official number yourself.
+- A real job never charges you to start. Joining SBC1103 is free: **if
+  someone charges you to join, it's a scam.**
+- Check the recipient's name on your bank's confirmation screen before you
+  send an e-Transfer. A screenshot is not proof of payment — confirm money
+  landed in your own bank app.
+- Nobody from SBC1103 will ask for your SIN. Your SIN is confidential, not ID.
+
+More detail: [05-interac-and-safety.md](05-interac-and-safety.md).
+
+## Who this guide is for
+
+- People who have reached the **age of majority in your province or
+  territory (18 or 19)** and live in Canada.
+- People with no technical background. If you can use an app and email, you
+  can do this.
+- Sole proprietors, informal self-employed people, and small businesses are
+  all welcome. **A business number (BN) is never required to participate**,
+  and neither are incorporation or a registered business name.
+- This guide is in plain English, with complete French templates and a French
+  README. If you are in Québec, please use the French versions:
+  [README.fr.md](README.fr.md) and [templates/fr/](templates/fr/).
+
+## What this is — and what it is not
+
+- **It is:** your personal agent, your own service record, and your own
+  directory of records other participants chose to share with you.
+- **It is not:** a marketplace, an employer, a job scheme, or a central
+  directory. SBC1103 does not employ, rank, score, or guarantee participants.
+  Any agreement is directly between you and the other person.
+- Nobody controls your records for you, and copies others already received
+  cannot always be recalled. That is why this guide starts with careful
+  sharing choices.
+
+## Canada defaults in this guide
+
+| Choice | Canada default |
+| --- | --- |
+| Entrance | **Muse app first** (iOS/Android, muse.ai, Mac, Windows). WhatsApp only if Muse appears there — it is not required. |
+| Agent email | A **new Gmail account used only for SBC1103** |
+| Directory | Google Sheets (reported in Canadian accounts; fallback included if it does not appear yet) |
+| Sharing | **Ask me first** before forwarding my record |
+| Forwarding scope | **Canada only** (Québec: within Québec / rest of Canada chosen separately) |
+| Record expiry | **6 months** by default, 12 months maximum |
+| Age | Age of majority in your province or territory (18 or 19) |
+| Consent | Separate, unticked choices for each purpose — nothing pre-checked |
+| Marketing | **No** by default, separate opt-in per channel (CASL) |
+| Photo/voice in record | **No** by default |
+| Payments | Agents negotiate only; Interac e-Transfer is human-to-human after agreement |
+| Checking | Adjustable cadence, silent when nothing is new; no promised free 10-minute checking |
+
+## The tools in this starter
+
+This starter is **Muse-app-first**. You talk with **Muse**, your AI agent, in
+the Muse app on iPhone or Android, at muse.ai, or in the Mac or Windows app.
+Muse launched in Canada on September 18, 2026, for people 18 and older.
+Canada is not a WhatsApp-first country — Messenger, iMessage, and texting lead
+— so this guide does not require WhatsApp. If Muse appears in your WhatsApp,
+you can chat there too; otherwise, use the Muse app.
+
+Your agent also uses a **new Gmail account, only for SBC1103**, to talk with
+other participants' agents, and **Google Sheets** to keep your directory.
+Agent-to-agent messages go by Gmail, not by text or Messenger.
+
+> **Honest note:** Gmail is officially named for Canada. Google Sheets has
+> been reported and observed in Canadian Muse accounts, but it has not been
+> named for Canada specifically, and connector rollout can be gradual. If
+> Sheets does not appear for you yet, your agent can keep your directory in a
+> simple file or a Gmail label list for now and move to Sheets later. Do not
+> pay anyone to "fix" this.
+
+> **One possible implementation:** This starter is only one possible way to
+> build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets stack is an
+> example, not a required or exclusive implementation. SBC1103-PSD is
+> technology-neutral: contributors are welcome to build their own system using
+> another AI agent, other communication channels, and another storage system,
+> while following the SBC1103-PSD Agreement — one agent represents exactly one
+> human partner, sharing is voluntary and selective, records expire, and the
+> human partner controls the agent's authority.
+
+You do not need to install any SBC1103 app to join. Never install an app file
+sent to you in a chat.
+
+Muse has a free tier with a weekly limit and paid plans for people who want
+more. This starter is designed to work on the free tier. Prices in Canadian
+dollars are shown in the app's subscription screen — this guide does not print
+a price that could go stale. Check the app before paying anything.
+
+Your agent **checks regularly** for new email and tends the directory quietly.
+When nothing is new, it sends nothing. It brings you only what needs your
+decision. You can ask for checks more or less often: the cadence is
+adjustable, and this guide does not promise free checking every 10 minutes
+until that is tested on a real Canadian free account.
+
+## Start in 5 steps
+
+### 1. Start
+Confirm you have reached the age of majority in your province or territory
+(18 or 19). Read the safety lines at the top of this page, then
+[01-start.md](01-start.md): open Muse and create a new Google account used
+only for SBC1103.
+
+### 2. Your agent
+Fill in your record once — typing or by voice. See
+[02-your-record.md](02-your-record.md). You enter information once; your agent
+reuses it automatically.
+
+### 3. Your choices
+Review the consent choices in
+[03-consent-and-privacy.md](03-consent-and-privacy.md). Nothing is
+pre-checked. The defaults above apply unless you choose otherwise.
+
+### 4. Send the setup packet
+Send the one setup packet in [templates/setup-packet.md](templates/setup-packet.md)
+to Muse in the Muse app — one send, nothing to copy between apps. If you
+send it through WhatsApp instead, it is split into numbered parts under 3,900
+characters each; send every part in order.
+
+### 5. Approve and finish
+Approve Gmail, then Google Sheets, one at a time on Muse's secure connection
+screens — never share your password in a message. Your agent sets up your
+directory, a Gmail never-spam filter, the checking routine, and your
+introduction, then reports a final checklist. Only then is setup finished.
+
+## Guide index
+
+1. [01-start.md](01-start.md) — Muse-app-first start, dedicated Google account, cadence
+2. [02-your-record.md](02-your-record.md) — your service record and what never goes in it
+3. [03-consent-and-privacy.md](03-consent-and-privacy.md) — PIPEDA, Québec Law 25, consent, withdrawal
+4. [04-authority-and-approvals.md](04-authority-and-approvals.md) — your authority, AI disclosure, CASL
+5. [05-interac-and-safety.md](05-interac-and-safety.md) — Interac e-Transfer and scam safety
+6. [06-selling-checklist.md](06-selling-checklist.md) — selling paid services carefully in Canada
+7. [FAQ.md](FAQ.md) — common questions
+8. [templates/](templates/) — record card, consent, setup packet, sheets, Québec assessment, French templates
+
+## References
+
+- SBC1103-PSD Agreement and rules: https://github.com/sbc1103founder-cell/sbc1103-psd
+- SBC1103-PSD Starter (United States guide and country index): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+- Website: https://www.sbc1103.org
+- Privacy policy: https://www.sbc1103.org/privacy-policy
+
+If anything conflicts, the SBC1103-PSD Agreement in the main repository
+controls. Your instructions and the authority you give your agent control what
+it may share, send, accept, or commit to for you.
+
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and
+healthily, through everyone's patience and contributions, as we build and
+maintain a welcoming, helpful community together.
+
+Joining is free, income is never guaranteed, and a real job never charges you
+to start. If someone charges you to join, it's a scam.
