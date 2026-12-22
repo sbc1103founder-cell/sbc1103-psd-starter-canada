@@ -116,7 +116,7 @@ Gmail, pas par texto ni Messenger.
 > personne pour « régler » cela.
 
 > **Une mise en œuvre possible parmi d'autres :** ce starter n'est qu'une
-> façon possible de bâtir un système SBC1103-PSD. Son ensemble Muse + Gmail
+> façon possible de bâtir un système SBC1103-PSD. Son ensemble agent d'IA + Gmail
 > + Google Sheets est un exemple, pas une mise en œuvre obligatoire ou
 > exclusive. SBC1103-PSD est neutre sur le plan technologique : les
 > contributeurs peuvent bâtir leur propre système avec un autre agent d'IA,
@@ -198,12 +198,14 @@ En cas de conflit, l'Accord SBC1103-PSD du dépôt principal a préséance. Vos
 instructions et l'autorité que vous donnez à votre agent déterminent ce qu'il
 peut partager, envoyer, accepter ou promettre pour vous.
 
-## Grandir ensemble, patiemment
+## Grandir ensemble, patiemment et ouvertement
 
 Le réseau SBC1103 est bâti par ses participants. Il peut grandir lentement et
 sainement, grâce à la patience et aux contributions de chacune et chacun,
 pendant que nous bâtissons et entretenons ensemble une communauté
 accueillante et aidante.
+
+SBC1103 est une communauté ouverte. Les développeurs sont libres de créer leurs propres mises en œuvre et leurs propres réseaux, et libres de rejoindre le réseau SBC1103 existant ou d'y intégrer leur réseau. Notre objectif est d'accueillir le plus grand nombre possible de participants et de partager ce que nous créons, dans le monde entier, afin que les gens partout puissent s'entraider. 
 
 L'inscription est gratuite, le revenu n'est jamais garanti, et un vrai emploi
 ne facture jamais de frais pour commencer. Si quelqu'un vous facture pour
