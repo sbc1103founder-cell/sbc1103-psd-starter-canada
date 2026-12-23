@@ -25,6 +25,12 @@ gratuite. Il n'y a aucuns frais, et aucun revenu n'est garanti.
 > pas un programme gouvernemental et n'est approuvé ni par le gouvernement du
 > Canada, ni par l'ARC, ni par une banque.
 
+### Affiche imprimable d'une page
+
+<img src="assets/flyer-fr.png" alt="SBC1103 flyer" width="420">
+
+[Télécharger l'affiche imprimable d'une page (PDF)](assets/flyer-fr.pdf)
+
 ## Lisez ceci d'abord — restez en sécurité
 
 - Votre banque, l'ARC et Interac ne vous demanderont jamais votre mot de
